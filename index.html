@@ -609,7 +609,7 @@ $$('.split').forEach((el, n) => {
 
 /* ---------- hero ---------- */
 const VIDEO_URL = 'assets/hero-scrub.mp4';
-const VIDEO_BYTES = 2387125;
+const VIDEO_BYTES = 2393000;
 const POSTER_URL = 'assets/hero-poster.jpg';
 const hero = $('#hero'), stage = $('#stage'), video = $('#hero-video'), ring = $('.ring'), posterLayer = $('.poster', stage);
 const bands = $$('.band', stage).map((el, i, all) => ({ el, a: +el.dataset.a, b: +el.dataset.b, first: i === 0, last: i === all.length - 1, ramp: +el.dataset.ramp || 0, op: -1, k: -1, live: null }));
